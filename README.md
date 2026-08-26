@@ -1,140 +1,149 @@
-<!--
-  Fancy GitHub Profile README for: Arman Sajjadi
--->
+<div align="center">
 
-<!-- BANNER -->
-<p align="center">
-  <img
-    src="https://capsule-render.vercel.app/api?type=waving&color=0:1e3c72,100:2a5298&height=230&section=header&text=Arman%20Sajjadi&fontSize=45&fontColor=ffffff&animation=fadeIn&fontAlignY=35&font=Fira+Code"
-    alt="header"
-  />
-</p>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f2027,50:203a43,100:2c5364&height=250&section=header&text=Arman%20Sajjadi&fontSize=48&fontColor=ffffff&animation=fadeIn&fontAlignY=35&font=Fira+Code&desc=AI%20%26%20Computer%20Vision%20Researcher&descAlignY=55&descSize=20" alt="header"/>
 
+<a href="https://github.com/Armansajjadi">
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=2800&pause=900&color=36BCF7&center=true&vCenter=true&width=800&lines=Computer+Vision+%26+Multimodal+Learning;Attention+Mechanisms+%26+Transformers;Published+Researcher+%40+Springer+%2B+Nature;Aspiring+PhD+in+AI+%2F+Remote+Sensing" alt="Typing SVG"/>
+</a>
 
-<!-- TYPING -->
-<p align="center">
-  <a href="https://github.com/Armansajjadi">
-    <img
-      src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=22&duration=2500&pause=800&color=36BCF7&center=true&vCenter=true&width=700&lines=AI+%26+Machine+Learning+Researcher;Computer+Vision+%26+Multimodal+Learning;Attention+Mechanisms+%26+Transformers"
-      alt="Typing SVG"
-    />
-  </a>
-</p>
+<br/>
 
----
+<a href="https://www.linkedin.com/in/arman-sajjadi-7789b7268"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"/></a>
+<a href="mailto:arman.sajadi10@gmail.com"><img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white"/></a>
+<a href="https://github.com/Armansajjadi"><img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white"/></a>
 
-## 👋 About Me
+<img src="https://komarev.com/ghpvc/?username=Armansajjadi&label=Profile%20Views&color=36BCF7&style=flat" alt="profile views"/>
 
-> AI researcher who enjoys teaching machines how to see, listen, and reason with attention.
+</div>
 
-- 🤖 Working mainly on **AI & Machine Learning**, with a strong focus on **Computer Vision** and **multimodal models**
-- 🧠 Particularly interested in **attention mechanisms** and **transformer-based architectures**
-- 🧪 Love experimenting with **PyTorch**, custom loss functions, and training tricks
-- 🎯 Goal: build intelligent systems that are robust, interpretable, and deployable – not just good on a single benchmark
+<br/>
 
----
+## 🧠 About Me
 
-## 🧠 Tech Stack
+```yaml
+name: "Arman Sajjadi"
+role: "AI & Computer Vision Researcher"
+affiliation: "University of Tabriz — Computer Engineering"
+labs: ["DigiTAR Lab", "Data Science Lab"]
+focus: ["Computer Vision", "Multimodal Learning", "Transformers", "Attention Mechanisms"]
+goal: "PhD in AI — remote sensing & satellite image analysis"
+philosophy: "Build systems that are robust, interpretable, and reliable — not just good on one benchmark"
+```
 
-### Core AI & Data
+<br/>
 
-![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
-![PyTorch](https://img.shields.io/badge/PyTorch-EE4C2C?style=for-the-badge&logo=pytorch&logoColor=white)
-![TensorFlow](https://img.shields.io/badge/TensorFlow-FF6F00?style=for-the-badge&logo=tensorflow&logoColor=white)
-![Jupyter Notebook](https://img.shields.io/badge/Jupyter-F37626?style=for-the-badge&logo=jupyter&logoColor=white)
-![HuggingFace](https://img.shields.io/badge/Hugging%20Face-ffcc4d?style=for-the-badge&logo=huggingface&logoColor=000)
-![scikit-learn](https://img.shields.io/badge/scikit--learn-F7931E?style=for-the-badge&logo=scikitlearn&logoColor=white)
-![OpenCV](https://img.shields.io/badge/OpenCV-27338e?style=for-the-badge&logo=opencv&logoColor=white)
-![Pandas](https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white)
-![NumPy](https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white)
-![Matplotlib](https://img.shields.io/badge/Matplotlib-11557c?style=for-the-badge&logo=matplotlib&logoColor=white)
+## 📄 Publications
 
-### Software & Tools
+<table width="100%">
+<tr>
+<td width="50%" valign="top">
 
-![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
-![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
-![VS Code](https://img.shields.io/badge/VSCode-007ACC?style=for-the-badge&logo=visualstudiocode&logoColor=white)
+### 🎭 Audio–Visual Emotion Recognition
+**Signal, Image and Video Processing** · *Springer, 2026*
 
----
+Bidirectional joint cross-attention fusion of a **Swin Transformer** and **Wav2Vec 2.0**, letting audio and visual streams refine each other.
 
+| Dataset | Accuracy |
+|:--|:--:|
+| RAVDESS | **94.80%** |
+| CREMA-D | **85.23%** |
 
-## 📚 Research Highlights
+📎 [doi.org/10.1007/s11760-026-05641-7](https://doi.org/10.1007/s11760-026-05641-7)
 
-<table>
-  <tr>
-    <td width="50%">
-      <h4>🕵️‍♂️ Multimodal Deepfake Detection (in-review)</h4>
-      <ul>
-        <li>Two-branch architecture combining <b>spatio-temporal</b> and <b>frequency-temporal</b> information</li>
-        <li>Investigating artifacts in both pixel and frequency domains for higher robustness</li>
-        <li>Using MLP-Mixer to fuse representations across spatio-temporal and temporal-frequency</li>
-      </ul>
-    </td>
-    <td width="50%">
-      <h4>🙂 Audio–Visual Emotion Recognition (in-review)</h4>
-      <ul>
-        <li>Joint modeling of <b>video</b> and <b>audio</b> streams for affective computing</li>
-        <li>Exploring temporal modeling with cross-modal attention</li>
-        <li>Interested in bias, fairness, and real-world reliability of emotion recognition systems</li>
-      </ul>
-    </td>
-  </tr>
+</td>
+<td width="50%" valign="top">
+
+### 🕵️ Robust Deepfake Detection
+**Scientific Reports** · *Nature Portfolio, 2026*
+
+Dual-domain, two-branch architecture combining **spatio-temporal** and **frequency-domain** artifacts, fused via **MLP-Mixer**.
+
+| Focus | Approach |
+|:--|:--:|
+| Domain 1 | Spatio-temporal |
+| Domain 2 | Frequency-temporal |
+
+📎 [nature.com/articles/s41598-026-65079-2](https://www.nature.com/articles/s41598-026-65079-2)
+
+</td>
+</tr>
 </table>
 
----
+<br/>
 
 ## 🔭 Currently Exploring
 
-- 🎬 **Action Recognition from Video** – building and evaluating models for my bachelor's final project, focusing on temporal dynamics and robust feature representations  
-- 🧲 **Attention & Transformers** – efficient self-attention, cross-attention, and hybrid CNN–Transformer backbones  
-- 🏎 **Efficient Models** – GPU-friendly, memory-efficient architectures that still perform strongly  
+<table width="100%">
+<tr>
+<td align="center" width="33%">
 
+**🎮 Reinforcement Learning**
+Foundations & contextual bandits
 
+</td>
+<td align="center" width="33%">
 
+**⚡ Efficient Transformers**
+Hybrid CNN–Transformer backbones
 
-## 🧮 Favorite Quote – Alan Turing
+</td>
+</tr>
+</table>
 
-<p align="center">
-  <img
-    src="https://upload.wikimedia.org/wikipedia/commons/a/a1/Alan_Turing_Aged_16.jpg"
-    alt="Alan Turing"
-    width="140"
-    style="border-radius: 50%; border: 2px solid #ffffff33;"
-  />
-</p>
+<br/>
 
-<p align="center">
-  <i>
-    “Sometimes it is the people no one imagines anything of who do the things that no-one can imagine.”
-  </i>
-  <br/>
-  <b>— Alan Turing</b>
-</p>
+## 🛠️ Tech Stack
 
----
+<div align="center">
 
-## 📫 Connect with Me
+**Core AI & Data**
 
-<p align="center">
-  <a href="https://www.linkedin.com/in/arman-sajjadi-7789b7268">
-    <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
-  </a>
-  &nbsp;
-  <a href="mailto:arman.sajadi10@gmail.com">
-    <img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" />
-  </a>
-  &nbsp;
-  <a href="https://github.com/Armansajjadi">
-    <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" />
-  </a>
-</p>
+<img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white"/>
+<img src="https://img.shields.io/badge/PyTorch-EE4C2C?style=for-the-badge&logo=pytorch&logoColor=white"/>
+<img src="https://img.shields.io/badge/TensorFlow-FF6F00?style=for-the-badge&logo=tensorflow&logoColor=white"/>
+<img src="https://img.shields.io/badge/Hugging%20Face-ffcc4d?style=for-the-badge&logo=huggingface&logoColor=000"/>
+<img src="https://img.shields.io/badge/scikit--learn-F7931E?style=for-the-badge&logo=scikitlearn&logoColor=white"/>
+<img src="https://img.shields.io/badge/OpenCV-27338e?style=for-the-badge&logo=opencv&logoColor=white"/>
+<img src="https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white"/>
+<img src="https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white"/>
 
-<p align="center">
-  If you're into AI, computer vision, multimodal learning, or just strange ideas that might work — feel free to reach out 🚀
-</p>
+**Tools**
 
----
+<img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white"/>
+<img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white"/>
+<img src="https://img.shields.io/badge/VS%20Code-007ACC?style=for-the-badge&logo=visualstudiocode&logoColor=white"/>
+<img src="https://img.shields.io/badge/Jupyter-F37626?style=for-the-badge&logo=jupyter&logoColor=white"/>
 
-<p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:2a5298,100:1e3c72&height=120&section=footer"/>
-</p>
+</div>
+
+<br/>
+
+## 📊 GitHub Stats
+
+<div align="center">
+<img src="https://github-readme-stats.vercel.app/api?username=Armansajjadi&show_icons=true&theme=tokyonight&hide_border=true&count_private=true" height="165"/>
+<img src="https://github-readme-streak-stats.herokuapp.com/?user=Armansajjadi&theme=tokyonight&hide_border=true" height="165"/>
+</div>
+
+<div align="center">
+<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Armansajjadi&layout=compact&theme=tokyonight&hide_border=true" height="165"/>
+</div>
+
+<br/>
+
+<div align="center">
+
+### 💬 A thought I keep coming back to
+
+*"Sometimes it is the people no one imagines anything of who do the things that no-one can imagine."*
+**— Alan Turing**
+
+</div>
+
+<br/>
+
+<div align="center">
+If you're into computer vision, multimodal learning, remote sensing, or just interesting research problems — feel free to reach out 🚀
+
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:2c5364,50:203a43,100:0f2027&height=150&section=footer"/>
+</div>
